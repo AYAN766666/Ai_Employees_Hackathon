@@ -1,0 +1,28 @@
+{
+  "briefing_id": "e9373d1e-7270-4107-80c4-889e3734bd06",
+  "created_at": "2026-02-17T10:22:22.009782",
+  "period": "daily",
+  "total_tasks": 8,
+  "completed_tasks": 2,
+  "pending_tasks": 6,
+  "risk_incidents": 0,
+  "tasks_by_priority": {
+    "P3": 6,
+    "P2": 2
+  },
+  "tasks_by_category": {
+    "admin": 4,
+    "financial": 2,
+    "communication": 2
+  },
+  "recommendations": [
+    "Task completion rate is low. Review approval workflow and potential bottlenecks."
+  ],
+  "kpi_metrics": {
+    "task_completion_rate": 0.25,
+    "efficiency_score": 0.25,
+    "total_tasks_processed": 8,
+    "high_risk_percentage": 0.0,
+    "financial_task_percentage": 25.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": "4f16655d-cba5-4cff-9ebc-e1c9acde6fa0",
+  "content": "---\ntype: approval_request\naction: send_email\nto: test@example.com\nsubject: \"Test Approved Email\"\nattachment: \"\"\nstatus: pending\n---\n\n# Email Approval Request\n\n## Details\n- **To**: test@example.com\n- **Subject**: Test Approved Email\n- **Attachment**: None\n\n## Content\nThis is a test email that has already been approved.\n\nBest regards,\nAI Employee\n",
+  "priority": "normal",
+  "category": "email",
+  "risk_level": "medium",
+  "approval_status": "approved",
+  "execution_status": "pending_approval",
+  "created_at": "2026-02-25 01:12:57.963725",
+  "updated_at": "2026-02-25 01:12:58.000110",
+  "plan": null,
+  "folder_path": "/Done",
+  "source": null,
+  "metadata": null
+}

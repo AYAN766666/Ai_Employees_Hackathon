@@ -1,0 +1,15 @@
+{
+  "task_id": "c6998fa3-1f8d-4287-b022-f6909c2f64fb",
+  "content": "---\ntype: approval_request\naction: send_email\nto: client@example.com\nsubject: \"Invoice #123\"\nattachment: \"/Vault/Invoices/invoice_123.pdf\"\nstatus: pending\n---\n\n# Email Approval Request\n\n## Details\n- **To**: client@example.com\n- **Subject**: Invoice #123\n- **Attachment**: /Vault/Invoices/invoice_123.pdf\n\n## Content\nDear Client,\n\nPlease find attached the invoice #123 for your recent service.\n\nBest regards,\nAI Employee\n",
+  "priority": "normal",
+  "category": "email_approval",
+  "risk_level": "medium",
+  "approval_status": "approved",
+  "execution_status": "completed",
+  "created_at": "2026-02-17 10:55:01.919062",
+  "updated_at": "2026-02-17 10:55:01.998815",
+  "plan": null,
+  "folder_path": "/Done",
+  "source": null,
+  "metadata": null
+}

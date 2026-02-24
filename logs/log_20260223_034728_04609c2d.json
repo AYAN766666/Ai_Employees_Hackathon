@@ -1,0 +1,12 @@
+{
+  "log_id": "04609c2d-258e-47ec-9d3d-43872378e049",
+  "timestamp": "2026-02-23T03:47:28.643926",
+  "task_id": "odoo_init",
+  "agent_name": "odoo_integration",
+  "priority": "P4",
+  "risk_level": "low",
+  "action_taken": "Odoo integration disabled - no credentials provided",
+  "approval_status": "n/a",
+  "execution_status": "disabled",
+  "error_code": null
+}

@@ -1,0 +1,49 @@
+{
+  "task_id": "e6a010cc-77eb-4efa-9bf8-a2f45a260b1d",
+  "content": "WhatsApp Message from +1234567891 received at 2026-02-17T10:56:11.655078:\n\nCall John asap\n\n---\n\n## Message Analysis\n- Type: urgent_task\n- Priority: high\n- Confidence: 2/5\n\n## Instructions\nProcess this WhatsApp request appropriately based on the message content.\n",
+  "priority": "P1",
+  "category": "communication",
+  "risk_level": "medium",
+  "approval_status": "not_required",
+  "execution_status": "failed",
+  "created_at": "2026-02-17 10:56:11.656352",
+  "updated_at": "2026-02-17 10:58:43.836364",
+  "plan": {
+    "task_id": "e6a010cc-77eb-4efa-9bf8-a2f45a260b1d",
+    "created_at": "2026-02-17 10:58:43.835789",
+    "steps": [
+      "Step 1: Identify recipient(s) and communication channel",
+      "Step 2: Draft communication with appropriate tone",
+      "Step 3: Review content: WhatsApp Message from +1234567...",
+      "Step 4: Verify contact information",
+      "Step 5: Send communication",
+      "Step 6: Log communication for tracking"
+    ],
+    "estimated_duration_minutes": 30,
+    "required_resources": [
+      "communication platform",
+      "contact database",
+      "AI employee system",
+      "logging system"
+    ],
+    "success_criteria": [
+      "Task 'WhatsApp Message from +1234567...' completed as per requirements",
+      "Communication sent/delivered successfully",
+      "All steps in plan executed successfully",
+      "Task logged in system"
+    ]
+  },
+  "folder_path": "/Done",
+  "source": "whatsapp",
+  "metadata": {
+    "whatsapp_message_id": "sim_1771307771",
+    "sender": "+1234567891",
+    "original_text": "Call John asap",
+    "analysis": {
+      "type": "urgent_task",
+      "priority": "high",
+      "confidence": 2,
+      "original_text": "Call John asap"
+    }
+  }
+}

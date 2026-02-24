@@ -1,0 +1,31 @@
+{
+  "task_id": "2035e76c-e10f-4625-a5f5-dfbb2821c52e",
+  "content": "Post update on LinkedIn about AI system completion linkdn open kro post kro kush b",
+  "priority": "P3",
+  "category": "admin",
+  "risk_level": "medium",
+  "approval_status": "required",
+  "execution_status": "pending",
+  "created_at": "2026-02-24 01:42:18.009521",
+  "updated_at": "2026-02-24 01:42:18.016936",
+  "plan": {
+    "task_id": "2035e76c-e10f-4625-a5f5-dfbb2821c52e",
+    "created_at": "2026-02-24 01:42:18.016901",
+    "steps": [
+      "Step 1: Process task - Post update on LinkedIn about AI system completion..."
+    ],
+    "estimated_duration_minutes": 5,
+    "required_resources": [
+      "organizational tools",
+      "file system",
+      "AI employee system",
+      "logging system"
+    ],
+    "success_criteria": [
+      "Task completed successfully"
+    ]
+  },
+  "folder_path": "/Pending_Approval",
+  "source": null,
+  "metadata": null
+}

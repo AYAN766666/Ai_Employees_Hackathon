@@ -1,0 +1,295 @@
+2026-02-21 04:28:14,556 - Orchestrator - INFO - File System Watcher initialized
+2026-02-21 04:28:14,588 - Scheduler - INFO - All scheduled tasks registered
+2026-02-21 04:33:43,562 - Orchestrator - INFO - File System Watcher initialized
+2026-02-21 04:33:43,592 - Scheduler - INFO - All scheduled tasks registered
+2026-02-21 04:33:44,462 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 04:33:44,489 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-21 04:33:44,534 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-21 04:33:44,875 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 04:33:44,902 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-21 04:33:44,936 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-21 04:33:45,224 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-21 04:33:45,458 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-21 04:33:45,692 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/vocab.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 04:33:45,714 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/vocab.json "HTTP/1.1 200 OK"
+2026-02-21 04:33:45,740 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/vocab.json "HTTP/1.1 200 OK"
+2026-02-21 04:33:46,108 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/merges.txt "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 04:33:46,131 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/merges.txt "HTTP/1.1 200 OK"
+2026-02-21 04:33:46,168 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/merges.txt "HTTP/1.1 200 OK"
+2026-02-21 04:33:46,446 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-02-21 04:33:46,690 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-02-21 04:33:46,926 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/tokenizer.json "HTTP/1.1 404 Not Found"
+2026-02-21 04:33:47,171 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-02-21 04:33:47,617 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 04:33:47,638 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-21 04:33:47,903 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-02-21 04:33:48,142 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-02-21 04:33:48,143 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-21 04:33:48,396 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-02-21 04:33:48,768 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/7b40bb0f92c45fefa957d088000d8648e5c7fa33 "HTTP/1.1 200 OK"
+2026-02-21 04:36:42,603 - Orchestrator - INFO - File System Watcher initialized
+2026-02-21 04:36:42,625 - Scheduler - INFO - All scheduled tasks registered
+2026-02-21 04:36:43,444 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 04:36:43,473 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-21 04:36:43,731 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 04:36:43,761 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-21 04:36:44,022 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-21 04:36:44,267 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-21 04:36:44,679 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 04:36:44,705 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-21 04:36:44,999 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-02-21 04:36:45,278 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/7b40bb0f92c45fefa957d088000d8648e5c7fa33 "HTTP/1.1 200 OK"
+2026-02-21 04:55:33,456 - Orchestrator - INFO - File System Watcher initialized
+2026-02-21 04:55:33,477 - Scheduler - INFO - All scheduled tasks registered
+2026-02-21 04:55:34,296 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 04:55:34,320 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-21 04:55:34,565 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 04:55:34,593 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-23 03:37:18,250 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:37:18,271 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:37:18,273 - Watchdog - INFO - Starting Watchdog...
+2026-02-23 03:37:18,280 - Watchdog - INFO - Started process 'orchestrator' with PID 15316
+2026-02-23 03:37:18,280 - Watchdog - INFO - Watchdog status: 1/1 processes running
+2026-02-23 03:37:28,283 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:37:28,283 - Watchdog - INFO - Restarting process 'orchestrator'
+2026-02-23 03:37:28,286 - Watchdog - INFO - Started process 'orchestrator' with PID 808
+2026-02-23 03:37:28,288 - Watchdog - INFO - Successfully restarted process 'orchestrator'
+2026-02-23 03:37:38,289 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:37:38,291 - Watchdog - WARNING - Rate limiting restart for process 'orchestrator'
+2026-02-23 03:37:38,291 - Watchdog - ERROR - Failed to restart process 'orchestrator'
+2026-02-23 03:37:38,291 - Watchdog - ERROR - Error in process monitoring: dictionary changed size during iteration
+2026-02-23 03:37:48,281 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:38:18,283 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:38:48,284 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:39:18,285 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:39:48,285 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:40:18,286 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:40:48,287 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:41:16,685 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:41:16,703 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:41:16,705 - Watchdog - INFO - Starting Watchdog...
+2026-02-23 03:41:16,711 - Watchdog - INFO - Started process 'orchestrator' with PID 10956
+2026-02-23 03:41:16,712 - Watchdog - INFO - Watchdog status: 1/1 processes running
+2026-02-23 03:41:18,288 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:41:26,712 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:41:26,713 - Watchdog - INFO - Restarting process 'orchestrator'
+2026-02-23 03:41:26,720 - Watchdog - INFO - Started process 'orchestrator' with PID 3528
+2026-02-23 03:41:26,722 - Watchdog - INFO - Successfully restarted process 'orchestrator'
+2026-02-23 03:41:36,723 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:41:36,723 - Watchdog - WARNING - Rate limiting restart for process 'orchestrator'
+2026-02-23 03:41:36,723 - Watchdog - ERROR - Failed to restart process 'orchestrator'
+2026-02-23 03:41:36,723 - Watchdog - ERROR - Error in process monitoring: dictionary changed size during iteration
+2026-02-23 03:41:46,713 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:41:48,290 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:42:16,714 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:42:18,291 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:42:46,714 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:42:48,292 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:43:16,715 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:43:18,293 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:43:46,716 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:43:48,295 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:44:14,495 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:44:14,513 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:44:14,515 - Watchdog - INFO - Starting Watchdog...
+2026-02-23 03:44:14,521 - Watchdog - INFO - Started process 'orchestrator' with PID 1176
+2026-02-23 03:44:14,522 - Watchdog - INFO - Watchdog status: 1/1 processes running
+2026-02-23 03:44:16,717 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:44:18,296 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:44:24,523 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:44:24,523 - Watchdog - INFO - Restarting process 'orchestrator'
+2026-02-23 03:44:24,526 - Watchdog - INFO - Started process 'orchestrator' with PID 13608
+2026-02-23 03:44:24,528 - Watchdog - INFO - Successfully restarted process 'orchestrator'
+2026-02-23 03:44:34,529 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:44:34,530 - Watchdog - WARNING - Rate limiting restart for process 'orchestrator'
+2026-02-23 03:44:34,530 - Watchdog - ERROR - Failed to restart process 'orchestrator'
+2026-02-23 03:44:34,530 - Watchdog - ERROR - Error in process monitoring: dictionary changed size during iteration
+2026-02-23 03:44:44,523 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:44:46,719 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:44:48,297 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:45:14,524 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:45:16,720 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:45:18,298 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:45:44,525 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:45:46,720 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:45:48,299 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:46:14,526 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:46:16,721 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:46:18,300 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:46:44,527 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:46:46,722 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:46:48,301 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:47:14,528 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:47:16,723 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:47:18,325 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:47:44,529 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:47:46,724 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:47:48,326 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:48:14,530 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:48:16,726 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:48:18,327 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:48:44,531 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:48:46,727 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:48:48,328 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:49:14,532 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:49:16,728 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:49:18,332 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:49:44,533 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:49:46,729 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:49:48,332 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:50:14,534 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:50:16,730 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:50:18,333 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:50:44,535 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:50:46,731 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:50:48,334 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:51:14,536 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:51:16,731 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:51:18,334 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:51:42,201 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:51:42,220 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:51:42,222 - Watchdog - INFO - Starting Watchdog...
+2026-02-23 03:51:42,228 - Watchdog - INFO - Started process 'orchestrator' with PID 15204
+2026-02-23 03:51:42,229 - Watchdog - INFO - Watchdog status: 1/1 processes running
+2026-02-23 03:51:44,536 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:51:46,732 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:51:48,335 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:51:52,230 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:51:52,230 - Watchdog - INFO - Restarting process 'orchestrator'
+2026-02-23 03:51:52,234 - Watchdog - INFO - Started process 'orchestrator' with PID 10956
+2026-02-23 03:51:52,235 - Watchdog - INFO - Successfully restarted process 'orchestrator'
+2026-02-23 03:52:02,237 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:52:02,237 - Watchdog - WARNING - Rate limiting restart for process 'orchestrator'
+2026-02-23 03:52:02,238 - Watchdog - ERROR - Failed to restart process 'orchestrator'
+2026-02-23 03:52:02,238 - Watchdog - ERROR - Error in process monitoring: dictionary changed size during iteration
+2026-02-23 03:52:12,230 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:52:14,540 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:52:16,734 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:52:18,336 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:52:42,231 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:52:44,542 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:52:46,735 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:52:48,338 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:53:12,232 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:53:14,543 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:53:16,736 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:53:18,339 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:53:42,233 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:53:44,544 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:53:46,738 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:53:48,340 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:54:12,234 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:54:14,545 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:54:16,739 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:54:18,341 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:54:42,234 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:54:44,546 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:54:46,295 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:54:46,314 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:54:46,316 - Watchdog - INFO - Starting Watchdog...
+2026-02-23 03:54:46,322 - Watchdog - INFO - Started process 'orchestrator' with PID 18960
+2026-02-23 03:54:46,322 - Watchdog - INFO - Watchdog status: 1/1 processes running
+2026-02-23 03:54:46,772 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:54:48,342 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:54:56,323 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:54:56,324 - Watchdog - INFO - Restarting process 'orchestrator'
+2026-02-23 03:54:56,328 - Watchdog - INFO - Started process 'orchestrator' with PID 19172
+2026-02-23 03:54:56,330 - Watchdog - INFO - Successfully restarted process 'orchestrator'
+2026-02-23 03:55:06,331 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:55:06,332 - Watchdog - WARNING - Rate limiting restart for process 'orchestrator'
+2026-02-23 03:55:06,332 - Watchdog - ERROR - Failed to restart process 'orchestrator'
+2026-02-23 03:55:06,332 - Watchdog - ERROR - Error in process monitoring: dictionary changed size during iteration
+2026-02-23 03:55:12,235 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:55:14,547 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:55:16,323 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:55:16,773 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:55:18,343 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:55:42,237 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:55:44,548 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:55:46,324 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:55:46,775 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:55:48,345 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:56:12,237 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:56:14,550 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:56:16,325 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:56:16,776 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:56:18,347 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:56:42,238 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:56:44,551 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:56:46,327 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:56:46,777 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:56:48,348 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:57:12,239 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:57:14,552 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:57:16,327 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:57:16,779 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:57:18,349 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:57:42,241 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:57:44,553 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:57:46,328 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:57:46,780 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:57:48,350 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:58:12,241 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:58:14,555 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:58:16,329 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:58:16,781 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:58:18,351 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:58:36,316 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:58:36,334 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:58:36,336 - Watchdog - INFO - Starting Watchdog...
+2026-02-23 03:58:36,344 - Watchdog - INFO - Started process 'orchestrator' with PID 14700
+2026-02-23 03:58:36,345 - Watchdog - INFO - Watchdog status: 1/1 processes running
+2026-02-23 03:58:42,243 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:58:44,555 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:58:46,344 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:58:46,783 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:58:48,352 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:59:12,244 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:59:14,557 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:59:16,345 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:59:16,784 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:59:18,353 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:59:42,258 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:59:44,558 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:59:46,346 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:59:46,785 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:59:48,353 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 04:00:12,260 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 04:00:14,559 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 04:00:16,347 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 04:00:16,787 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 04:00:18,355 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 04:00:42,260 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 04:00:44,560 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 04:00:46,349 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 04:00:46,788 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 04:00:48,356 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-24 01:10:48,040 - Orchestrator - INFO - File System Watcher initialized
+2026-02-24 01:10:52,247 - Scheduler - INFO - All scheduled tasks registered
+2026-02-24 01:10:52,266 - Watchdog - INFO - Starting Watchdog...
+2026-02-24 01:10:52,288 - Watchdog - INFO - Started process 'orchestrator' with PID 1780
+2026-02-24 01:10:52,292 - Watchdog - INFO - Watchdog status: 1/1 processes running
+2026-02-24 01:11:02,292 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-24 01:11:02,294 - Watchdog - INFO - Restarting process 'orchestrator'
+2026-02-24 01:11:02,306 - Watchdog - INFO - Started process 'orchestrator' with PID 16880
+2026-02-24 01:11:02,308 - Watchdog - INFO - Successfully restarted process 'orchestrator'
+2026-02-24 01:11:12,316 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-24 01:11:22,294 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-24 01:14:11,144 - Watchdog - INFO - Restarting process 'orchestrator'
+2026-02-24 01:14:11,153 - Watchdog - INFO - Started process 'orchestrator' with PID 12908
+2026-02-24 01:14:11,153 - Watchdog - INFO - Successfully restarted process 'orchestrator'
+2026-02-24 01:14:21,158 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-25 00:24:01,135 - Orchestrator - INFO - File System Watcher initialized
+2026-02-25 00:24:05,373 - Scheduler - INFO - All scheduled tasks registered
+2026-02-25 00:24:05,391 - Watchdog - INFO - Starting Watchdog...
+2026-02-25 00:24:05,409 - Watchdog - INFO - Started process 'orchestrator' with PID 4692
+2026-02-25 00:24:05,413 - Watchdog - INFO - Watchdog status: 1/1 processes running
+2026-02-25 00:24:15,418 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-25 00:24:15,419 - Watchdog - INFO - Restarting process 'orchestrator'
+2026-02-25 00:24:15,426 - Watchdog - INFO - Started process 'orchestrator' with PID 15904
+2026-02-25 00:24:15,426 - Watchdog - INFO - Successfully restarted process 'orchestrator'
+2026-02-25 00:24:25,428 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-25 00:24:25,430 - Watchdog - WARNING - Rate limiting restart for process 'orchestrator'
+2026-02-25 00:24:25,433 - Watchdog - ERROR - Failed to restart process 'orchestrator'
+2026-02-25 00:24:25,434 - Watchdog - ERROR - Error in process monitoring: dictionary changed size during iteration
+2026-02-25 00:24:35,417 - Watchdog - INFO - Watchdog status: 0/1 processes running

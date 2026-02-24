@@ -1,0 +1,38 @@
+{
+  "task_id": "e0d88b8b-78fa-458c-ba66-7f8c9af380a6",
+  "content": "Your task description here",
+  "priority": "P3",
+  "category": "operational",
+  "risk_level": "low",
+  "approval_status": "not_required",
+  "execution_status": "failed",
+  "created_at": "2026-02-18 22:42:14.386475",
+  "updated_at": "2026-02-18 22:42:14.393270",
+  "plan": {
+    "task_id": "e0d88b8b-78fa-458c-ba66-7f8c9af380a6",
+    "created_at": "2026-02-18 22:42:14.391263",
+    "steps": [
+      "Step 1: Analyze operational requirements",
+      "Step 2: Plan execution for: Your task description here",
+      "Step 3: Execute operational task",
+      "Step 4: Monitor and adjust as needed",
+      "Step 5: Document results and outcomes"
+    ],
+    "estimated_duration_minutes": 25,
+    "required_resources": [
+      "operational tools",
+      "monitoring system",
+      "AI employee system",
+      "logging system"
+    ],
+    "success_criteria": [
+      "Task 'Your task description here...' completed as per requirements",
+      "Operational objectives met",
+      "All steps in plan executed successfully",
+      "Task logged in system"
+    ]
+  },
+  "folder_path": "/Done",
+  "source": null,
+  "metadata": null
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": "ec63b171-99c9-4e1e-9dd7-f8d252c1d7ed",
+  "content": "---\ntype: approval_request\naction: send_email\nto: aayanu52@gmail.com\nsubject: Automated Email Task from AI Employee\nstatus: pending\ncreated_at: 2026-02-17T11:00:00\n---\n\n# Email Approval Request\n\n## Details\n- **To**: aayanu52@gmail.com\n- **Subject**: Automated Email Task from AI Employee\n- **Attachment**: None\n\n## Content\nHello,\n\nThis is an automated email sent by the AI Employee system to test the email functionality.\n\nThe system is working properly and can send emails with the approval workflow.\n\nBest regards,\nAI Employee System\n",
+  "priority": "normal",
+  "category": "email_approval",
+  "risk_level": "medium",
+  "approval_status": "approved",
+  "execution_status": "pending_approval",
+  "created_at": "2026-02-17 12:37:22.242497",
+  "updated_at": "2026-02-23 03:15:13.459949",
+  "plan": null,
+  "folder_path": "/Done",
+  "source": null,
+  "metadata": null
+}

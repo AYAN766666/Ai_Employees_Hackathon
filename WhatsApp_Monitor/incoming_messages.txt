@@ -1,0 +1,9 @@
+{"id": "sim_1771307744", "from": "+1234567890", "timestamp": "2026-02-17T10:55:44.431827", "text": "Please schedule a meeting tomorrow", "type": "text"}
+{"id": "sim_1771307771", "from": "+1234567890", "timestamp": "2026-02-17T10:56:11.648199", "text": "Please schedule a meeting tomorrow", "type": "text"}
+{"id": "sim_1771307771", "from": "+1234567891", "timestamp": "2026-02-17T10:56:11.655078", "text": "Call John asap", "type": "text"}
+{"id": "sim_1771307771", "from": "+1234567892", "timestamp": "2026-02-17T10:56:11.658267", "text": "What's the status on the project?", "type": "text"}
+{"id": "sim_1771307923", "from": "+1234567890", "timestamp": "2026-02-17T10:58:43.739537", "text": "URGENT: Please call the client immediately regarding the contract!", "type": "text"}
+{"id": "sim_1771307923", "from": "+0987654321", "timestamp": "2026-02-17T10:58:43.758956", "text": "Schedule team meeting for tomorrow at 10am", "type": "text"}
+{"id": "sim_1771314793", "from": "03198130598", "timestamp": "2026-02-17T12:53:13.620353", "text": "Hello AI Employee! This is a test message from my number to verify WhatsApp functionality.", "type": "text"}
+{"id": "sim_1771314816", "from": "03198130598", "timestamp": "2026-02-17T12:53:36.255278", "text": "Hello AI Employee! This is a test message from my number to verify WhatsApp functionality.", "type": "text"}
+{"id": "sim_1771314816", "from": "03198130598", "timestamp": "2026-02-17T12:53:36.259121", "text": "Please send a confirmation message to 03198130598 acknowledging receipt of this test.", "type": "text"}

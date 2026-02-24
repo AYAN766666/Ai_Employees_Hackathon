@@ -1,0 +1,12 @@
+{
+  "log_id": "5eb85b3b-fd6b-49a7-b1fa-0c903f160002",
+  "timestamp": "2026-02-21T04:36:42.607376",
+  "task_id": "linkedin_init",
+  "agent_name": "linkedin_mcp",
+  "priority": "P4",
+  "risk_level": "low",
+  "action_taken": "LinkedIn MCP disabled - no access token provided",
+  "approval_status": "n/a",
+  "execution_status": "disabled",
+  "error_code": null
+}

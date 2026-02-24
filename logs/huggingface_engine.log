@@ -1,0 +1,148 @@
+2026-02-21 05:27:25,094 - HuggingFaceAIEngine - INFO - Processing classification task with Hugging Face: 
+        Task: Send an email to john@example.com a...
+2026-02-21 05:27:25,095 - HuggingFaceAIEngine - INFO - Task processed successfully with Hugging Face
+2026-02-21 05:27:25,387 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 05:27:25,412 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-21 05:27:25,650 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 05:27:25,652 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-21 05:27:25,676 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-21 05:27:25,913 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-21 05:27:26,155 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-21 05:27:26,542 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-21 05:27:26,566 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-21 05:27:26,819 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-02-23 02:46:44,199 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"
+2026-02-23 03:04:26,007 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"
+2026-02-23 03:06:15,026 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:06:15,082 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:06:15,352 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:06:15,354 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-23 03:06:15,393 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:06:15,644 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:06:15,677 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-23 03:06:16,032 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-23 03:06:16,539 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-23 03:06:16,959 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:06:17,001 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:06:17,272 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-02-23 03:06:17,560 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium "HTTP/1.1 200 OK"
+2026-02-23 03:06:18,022 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/commits/main "HTTP/1.1 200 OK"
+2026-02-23 03:06:18,381 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/discussions?p=0 "HTTP/1.1 200 OK"
+2026-02-23 03:06:18,777 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/commits/refs%2Fpr%2F22 "HTTP/1.1 200 OK"
+2026-02-23 03:06:18,900 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:06:19,017 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-02-23 03:06:19,035 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:06:19,273 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors "HTTP/1.1 302 Found"
+2026-02-23 03:06:19,386 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-02-23 03:07:21,922 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors "HTTP/1.1 302 Found"
+2026-02-23 03:07:21,924 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-23 03:07:22,115 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:07:22,133 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:07:22,195 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"
+2026-02-23 03:07:22,371 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:07:22,396 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:07:22,677 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:07:22,700 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-23 03:07:22,957 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-23 03:07:23,194 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-23 03:07:23,581 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:07:23,602 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:07:23,846 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-02-23 03:07:24,167 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium "HTTP/1.1 200 OK"
+2026-02-23 03:07:24,605 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/commits/main "HTTP/1.1 200 OK"
+2026-02-23 03:07:24,979 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/discussions?p=0 "HTTP/1.1 200 OK"
+2026-02-23 03:07:25,415 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/commits/refs%2Fpr%2F22 "HTTP/1.1 200 OK"
+2026-02-23 03:07:25,654 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-02-23 03:07:25,773 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:07:25,809 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/generation_config.json "HTTP/1.1 200 OK"
+2026-02-23 03:07:25,821 - Watchdog - INFO - Starting Watchdog...
+2026-02-23 03:07:25,848 - Watchdog - INFO - Started process 'orchestrator' with PID 15452
+2026-02-23 03:07:25,852 - Watchdog - INFO - Watchdog status: 1/1 processes running
+2026-02-23 03:07:25,927 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors "HTTP/1.1 302 Found"
+2026-02-23 03:07:35,854 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:07:35,854 - Watchdog - INFO - Restarting process 'orchestrator'
+2026-02-23 03:07:35,861 - Watchdog - INFO - Started process 'orchestrator' with PID 2184
+2026-02-23 03:07:35,862 - Watchdog - INFO - Successfully restarted process 'orchestrator'
+2026-02-23 03:07:45,864 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:07:45,866 - Watchdog - WARNING - Rate limiting restart for process 'orchestrator'
+2026-02-23 03:07:45,867 - Watchdog - ERROR - Failed to restart process 'orchestrator'
+2026-02-23 03:07:45,868 - Watchdog - ERROR - Error in process monitoring: dictionary changed size during iteration
+2026-02-23 03:07:55,854 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:08:25,855 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:08:55,857 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:09:25,858 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:12:10,737 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/discussions?p=0 "HTTP/1.1 200 OK"
+2026-02-23 03:12:11,642 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/commits/refs%2Fpr%2F22 "HTTP/1.1 200 OK"
+2026-02-23 03:12:11,889 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-02-23 03:12:12,148 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors "HTTP/1.1 302 Found"
+2026-02-23 03:12:15,820 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"
+2026-02-23 03:15:13,576 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"
+2026-02-23 03:20:25,184 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors "HTTP/1.1 302 Found"
+2026-02-23 03:20:25,486 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"
+2026-02-23 03:25:49,982 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"
+2026-02-23 03:29:21,476 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"
+2026-02-23 03:39:33,020 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:39:33,038 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:39:33,088 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-02-23 03:39:33,443 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors "HTTP/1.1 302 Found"
+2026-02-23 03:39:33,444 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:39:33,446 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-23 03:39:33,476 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:39:34,058 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:39:34,059 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"
+2026-02-23 03:39:34,086 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-23 03:39:34,670 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-23 03:39:34,979 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-23 03:39:35,594 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:39:35,621 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:39:35,872 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-02-23 03:39:36,147 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium "HTTP/1.1 200 OK"
+2026-02-23 03:39:36,573 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/commits/main "HTTP/1.1 200 OK"
+2026-02-23 03:39:36,847 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/discussions?p=0 "HTTP/1.1 200 OK"
+2026-02-23 03:39:37,708 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/commits/refs%2Fpr%2F22 "HTTP/1.1 200 OK"
+2026-02-23 03:39:38,237 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-02-23 03:39:38,421 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:39:38,469 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/refs%2Fpr%2F22/model.safetensors "HTTP/1.1 302 Found"
+2026-02-23 03:39:38,686 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/generation_config.json "HTTP/1.1 200 OK"
+2026-02-23 03:39:38,690 - Watchdog - INFO - Starting Watchdog...
+2026-02-23 03:39:38,703 - Watchdog - INFO - Started process 'orchestrator' with PID 14464
+2026-02-23 03:39:38,704 - Watchdog - INFO - Watchdog status: 1/1 processes running
+2026-02-23 03:39:48,705 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:39:48,705 - Watchdog - INFO - Restarting process 'orchestrator'
+2026-02-23 03:39:48,709 - Watchdog - INFO - Started process 'orchestrator' with PID 17940
+2026-02-23 03:39:48,709 - Watchdog - INFO - Successfully restarted process 'orchestrator'
+2026-02-23 03:39:58,710 - Watchdog - WARNING - Process 'orchestrator' has stopped
+2026-02-23 03:39:58,711 - Watchdog - WARNING - Rate limiting restart for process 'orchestrator'
+2026-02-23 03:39:58,711 - Watchdog - ERROR - Failed to restart process 'orchestrator'
+2026-02-23 03:39:58,711 - Watchdog - ERROR - Error in process monitoring: dictionary changed size during iteration
+2026-02-23 03:40:08,705 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:40:38,706 - Watchdog - INFO - Watchdog status: 0/1 processes running
+2026-02-23 03:47:28,646 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:47:28,667 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:47:28,901 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:47:28,927 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:47:29,170 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:47:29,195 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-23 03:47:29,677 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-23 03:47:29,912 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-23 03:47:30,309 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:47:30,335 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:47:31,047 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-02-23 03:47:31,411 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium "HTTP/1.1 200 OK"
+2026-02-23 03:47:31,910 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/commits/main "HTTP/1.1 200 OK"
+2026-02-23 03:48:15,485 - Orchestrator - INFO - File System Watcher initialized
+2026-02-23 03:48:15,504 - Scheduler - INFO - All scheduled tasks registered
+2026-02-23 03:48:15,567 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"
+2026-02-23 03:48:15,738 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:48:15,763 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:48:16,001 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:48:16,028 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-23 03:48:16,273 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-23 03:48:16,510 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-23 03:48:16,883 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 03:48:16,907 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/DialoGPT-medium/7b40bb0f92c45fefa957d088000d8648e5c7fa33/config.json "HTTP/1.1 200 OK"
+2026-02-23 03:48:17,176 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/microsoft/DialoGPT-medium/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-02-23 03:48:17,430 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium "HTTP/1.1 200 OK"
+2026-02-23 03:48:17,919 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/commits/main "HTTP/1.1 200 OK"
+2026-02-23 03:48:18,196 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/discussions?p=0 "HTTP/1.1 200 OK"
+2026-02-23 03:49:14,786 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/microsoft/DialoGPT-medium/xet-read-token/169716c2f0052ed69970c8f6914817afb3acde65 "HTTP/1.1 200 OK"

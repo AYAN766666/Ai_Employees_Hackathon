@@ -1,0 +1,37 @@
+{
+  "task_id": "ef8cdbc6-cf90-485c-89b6-74f8b36fbd03",
+  "content": "Send marketing email to all customers",
+  "priority": "P3",
+  "category": "communication",
+  "risk_level": "low",
+  "approval_status": "not_required",
+  "execution_status": "failed",
+  "created_at": "2026-02-16 21:34:46.769266",
+  "updated_at": "2026-02-16 21:34:46.774028",
+  "plan": {
+    "task_id": "ef8cdbc6-cf90-485c-89b6-74f8b36fbd03",
+    "created_at": "2026-02-16 21:34:46.772094",
+    "steps": [
+      "Step 1: Identify recipient(s) and communication channel",
+      "Step 2: Draft communication with appropriate tone",
+      "Step 3: Review content: Send marketing email to all cu...",
+      "Step 4: Verify contact information",
+      "Step 5: Send communication",
+      "Step 6: Log communication for tracking"
+    ],
+    "estimated_duration_minutes": 30,
+    "required_resources": [
+      "communication platform",
+      "contact database",
+      "AI employee system",
+      "logging system"
+    ],
+    "success_criteria": [
+      "Task 'Send marketing email to all cu...' completed as per requirements",
+      "Communication sent/delivered successfully",
+      "All steps in plan executed successfully",
+      "Task logged in system"
+    ]
+  },
+  "folder_path": "/Done"
+}

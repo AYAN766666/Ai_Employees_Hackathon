@@ -1,0 +1,28 @@
+{
+  "briefing_id": "85432279-251a-443b-a5cf-46332d2a6a33",
+  "created_at": "2026-02-17T10:17:51.630967",
+  "period": "daily",
+  "total_tasks": 2,
+  "completed_tasks": 1,
+  "pending_tasks": 1,
+  "risk_incidents": 0,
+  "tasks_by_priority": {
+    "P2": 1,
+    "P3": 1
+  },
+  "tasks_by_category": {
+    "financial": 1,
+    "communication": 1
+  },
+  "recommendations": [
+    "Task completion rate is low. Review approval workflow and potential bottlenecks.",
+    "High volume of financial tasks detected. Consider automating routine financial tasks under a specific threshold."
+  ],
+  "kpi_metrics": {
+    "task_completion_rate": 0.5,
+    "efficiency_score": 0.5,
+    "total_tasks_processed": 2,
+    "high_risk_percentage": 0.0,
+    "financial_task_percentage": 50.0
+  }
+}

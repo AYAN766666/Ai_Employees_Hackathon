@@ -1,0 +1,12 @@
+{
+  "log_id": "a2279fb0-9f7e-4d0f-93f0-fef798669787",
+  "timestamp": "2026-02-24T03:26:51.841048",
+  "task_id": "facebook_post_20260224_032651",
+  "agent_name": "facebook_mcp",
+  "priority": "P3",
+  "risk_level": "medium",
+  "action_taken": "Facebook posting failed: 'charmap' codec can't encode characters in position 11-12: character maps to <undefined>",
+  "approval_status": "approved",
+  "execution_status": "failed",
+  "error_code": null
+}

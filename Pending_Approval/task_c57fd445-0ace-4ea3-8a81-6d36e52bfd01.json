@@ -1,0 +1,31 @@
+{
+  "task_id": "c57fd445-0ace-4ea3-8a81-6d36e52bfd01",
+  "content": "Post update on LinkedIn: \"Personal AI Employee Gold Build demo complete!\"",
+  "priority": "P3",
+  "category": "admin",
+  "risk_level": "medium",
+  "approval_status": "required",
+  "execution_status": "pending",
+  "created_at": "2026-02-24 01:40:03.087802",
+  "updated_at": "2026-02-24 01:40:03.094161",
+  "plan": {
+    "task_id": "c57fd445-0ace-4ea3-8a81-6d36e52bfd01",
+    "created_at": "2026-02-24 01:40:03.094082",
+    "steps": [
+      "Step 1: Process task - Post update on LinkedIn: \"Personal AI Employee Gol..."
+    ],
+    "estimated_duration_minutes": 5,
+    "required_resources": [
+      "organizational tools",
+      "file system",
+      "AI employee system",
+      "logging system"
+    ],
+    "success_criteria": [
+      "Task completed successfully"
+    ]
+  },
+  "folder_path": "/Pending_Approval",
+  "source": null,
+  "metadata": null
+}

@@ -1,0 +1,36 @@
+{
+  "task_id": "59b0228e-0dc8-41a4-91b6-96ac3b76ab6c",
+  "content": "Client invoice overdue. Send reminder.",
+  "priority": "P2",
+  "category": "financial",
+  "risk_level": "medium",
+  "approval_status": "approved",
+  "execution_status": "completed",
+  "created_at": "2026-02-16 21:24:16.321420",
+  "updated_at": "2026-02-16 21:37:16.696013",
+  "plan": {
+    "task_id": "59b0228e-0dc8-41a4-91b6-96ac3b76ab6c",
+    "created_at": "2026-02-16 21:24:16.325612",
+    "steps": [
+      "Step 1: Review financial request details",
+      "Step 2: Verify budget availability",
+      "Step 3: Check for required approvals",
+      "Step 4: Process Client invoice overdue. Send reminder.",
+      "Step 5: Document transaction and update records"
+    ],
+    "estimated_duration_minutes": 25,
+    "required_resources": [
+      "financial records",
+      "approval system",
+      "AI employee system",
+      "logging system"
+    ],
+    "success_criteria": [
+      "Task 'Client invoice overdue. Send r...' completed as per requirements",
+      "Financial transaction recorded accurately",
+      "All steps in plan executed successfully",
+      "Task logged in system"
+    ]
+  },
+  "folder_path": "/Done"
+}
